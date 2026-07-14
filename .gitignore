@@ -1,0 +1,21 @@
+# Secrets -- never commit your real API key
+.env
+
+# Downloaded dataset (large, and CUAD asks you not to redistribute it
+# under your own repo -- link to the official source instead)
+data/contracts/
+data/CUAD_v1/
+
+# Generated / intermediate files (these are reproducible by re-running
+# the pipeline, so no need to version-control them)
+data/processed/
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS junk
+.DS_Store
